@@ -12,6 +12,6 @@
   },
   "devDependencies": {
     "@biomejs/biome": "2.6.9",
-    "playwright-chromium": "1.65.1"
+    "playwright-chromium": "1.65.2"
   }
 }
