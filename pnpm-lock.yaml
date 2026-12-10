@@ -218,13 +218,13 @@ importers:
     dependencies:
       '@fontsource-variable/inter':
         specifier: ^5.3.0
-        version: 5.3.0
+        version: 5.3.1
       '@fontsource/libre-baskerville':
         specifier: ^5.3.0
-        version: 5.3.0
+        version: 5.3.1
       '@fontsource/noto-sans-jp':
         specifier: ^5.3.0
-        version: 5.3.1
+        version: 5.3.2
       '@slidev/types':
         specifier: ^53.0.0
         version: 53.2.1(@nuxt/kit@3.21.11)(@oxc-project/types@0.160.0)(@vue/compiler-sfc@3.5.47)(cac@7.1.1)(crossws@0.4.17(srvx@1.0.8))(rolldown@1.3.4)(srvx@1.0.8)(typescript@6.0.3)(vite@8.4.1(@types/node@22.20.7)(jiti@2.7.0)(yaml@2.9.1))
@@ -237,10 +237,10 @@ importers:
     dependencies:
       '@fontsource-variable/inter':
         specifier: ^5.3.0
-        version: 5.3.0
+        version: 5.3.1
       '@fontsource-variable/noto-sans-jp':
         specifier: ^5.3.0
-        version: 5.3.1
+        version: 5.3.2
       '@slidev/types':
         specifier: ^53.0.0
         version: 53.2.1(@nuxt/kit@3.21.11)(@oxc-project/types@0.160.0)(@vue/compiler-sfc@3.5.47)(cac@7.1.1)(crossws@0.4.17(srvx@1.0.8))(rolldown@1.3.4)(srvx@1.0.8)(typescript@6.0.3)(vite@8.4.1(@types/node@22.20.7)(jiti@2.7.0)(yaml@2.9.1))
@@ -263,10 +263,10 @@ importers:
     dependencies:
       '@fontsource/ibm-plex-sans-jp':
         specifier: ^5.3.0
-        version: 5.3.1
+        version: 5.3.2
       '@fontsource/monaspace-neon':
         specifier: ^5.3.0
-        version: 5.3.0
+        version: 5.3.1
       '@slidev/types':
         specifier: ^53.0.0
         version: 53.2.1(@nuxt/kit@3.21.11)(@oxc-project/types@0.160.0)(@vue/compiler-sfc@3.5.47)(cac@7.1.1)(crossws@0.4.17(srvx@1.0.8))(rolldown@1.3.4)(srvx@1.0.8)(typescript@6.0.3)(vite@8.4.1(@types/node@22.20.7)(jiti@2.7.0)(yaml@2.9.1))
@@ -607,23 +607,23 @@ packages:
   '@floating-ui/utils@0.2.12':
     resolution: {integrity: sha512-HpCo8tmWzLVad5s2d19EhAz5zqrrQ6s69qd6moPMQvkOuSwDT1YgRfWSVuc4ennqrgv3OHppiOGMQ7oC13yIww==}
 
-  '@fontsource-variable/inter@5.3.0':
-    resolution: {integrity: sha512-OupL48va4JNofb97w6NYeF9S7W/kHNKM0Er8Dem5nqi4jeOLrVJDoE8tZEpnMJmtkvNbB1EIPPwHcdkF6b1oUA==}
+  '@fontsource-variable/inter@5.3.1':
+    resolution: {integrity: sha512-McJ04rv2/XRd98ijTMKdCTKTDn3DLEiKQ3ZwZ2/DZ+SZPLDVyBkmECYEOV322SwIljiiUzis+IZ6NxZ7+bUPQQ==}
 
-  '@fontsource-variable/noto-sans-jp@5.3.1':
-    resolution: {integrity: sha512-/anGvJFc5y36f8DJ+3TSh2+KAvaRLA9PaLUMvneeY5s4j8m+8X4F3lE/sjTuG9YI5BX4sykvCk4TuJMG7ecMRQ==}
+  '@fontsource-variable/noto-sans-jp@5.3.2':
+    resolution: {integrity: sha512-cTSTDvPrhRmsn1Ks55chkQ364Tem6a0MVrFhgscMPf62CP6+vK27s3mLSZMyB0hwte7HafZ+g1EBtltPZGaJIA==}
 
-  '@fontsource/ibm-plex-sans-jp@5.3.1':
-    resolution: {integrity: sha512-lFejXBGcWN/htaffKJryghb/zd2WKwFKyJWJRTcRP57/HUAGEdjNHI0UtIUN8pv4A5F9hPBxZ0dY8oILd88xIA==}
+  '@fontsource/ibm-plex-sans-jp@5.3.2':
+    resolution: {integrity: sha512-ddUbEhQwY1Bnve3eOKWnHxYciVPytD2SWlO37PahSdm7kcgdA/PGnBeXOWyLRNpTEOHuBthDOfNAyO/nDqUEhw==}
 
-  '@fontsource/libre-baskerville@5.3.0':
-    resolution: {integrity: sha512-IA6OLq36/JWMX70Fha15sri2qWsijFh7hgdDXCRZHjKUHtWarLQoiGilvm7iMqm7HiYFEv9acF3+IuRHO9kUiA==}
+  '@fontsource/libre-baskerville@5.3.1':
+    resolution: {integrity: sha512-U+fZ5mF52rvVFLKxrijvwPV6PBgZ2h5eD1ULvzc16RXnv0d6zX935qkTx0b684VuF04dN/t20WQXGHdr4F4Onw==}
 
-  '@fontsource/monaspace-neon@5.3.0':
-    resolution: {integrity: sha512-a4B4L4nmW+mW42gDb6JUugy2fA3DC0QKi2yRMXKzuNsN+wHhUvrqgYndIBMds+Evq/cWaMJgd06x14dHuBNxwA==}
+  '@fontsource/monaspace-neon@5.3.1':
+    resolution: {integrity: sha512-hAXa4sNc/E7x211xPB1TaOGUn15CTzGH4aLa2Q0KpnjLRHqxZEZHXaXoRthcLAlVCb/gdQcKbcvRdTWhSz2fmw==}
 
-  '@fontsource/noto-sans-jp@5.3.1':
-    resolution: {integrity: sha512-9NNBB/M9PextLYVXGSfIaLZsPnrt5UDw8g2B6T0M775H2yb/oekApSjuS1XKOP7FPcMMEnTavR5rJGDM66qKtA==}
+  '@fontsource/noto-sans-jp@5.3.2':
+    resolution: {integrity: sha512-u0L7ctzYPVNcNXSgnclPMaf/VTTmT5bE4FucRZFpQKnezCx9Q2HNFBgMGy6U6FfYkxdymu5WWstp3dxicyRsnA==}
 
   '@hono/node-server@2.1.11':
     resolution: {integrity: sha512-KzKz9vl4vvr1vgLHamj+g5uonbrj5NwAdO3yzOS6cd2HjALVeOgTgeZOyAzNxejbkfOOPIcvuf/Tg8l1pEFLog==}
@@ -3626,17 +3626,17 @@ snapshots:
 
   '@floating-ui/utils@0.2.12': {}
 
-  '@fontsource-variable/inter@5.3.0': {}
+  '@fontsource-variable/inter@5.3.1': {}
 
-  '@fontsource-variable/noto-sans-jp@5.3.1': {}
+  '@fontsource-variable/noto-sans-jp@5.3.2': {}
 
-  '@fontsource/ibm-plex-sans-jp@5.3.1': {}
+  '@fontsource/ibm-plex-sans-jp@5.3.2': {}
 
-  '@fontsource/libre-baskerville@5.3.0': {}
+  '@fontsource/libre-baskerville@5.3.1': {}
 
-  '@fontsource/monaspace-neon@5.3.0': {}
+  '@fontsource/monaspace-neon@5.3.1': {}
 
-  '@fontsource/noto-sans-jp@5.3.1': {}
+  '@fontsource/noto-sans-jp@5.3.2': {}
 
   '@hono/node-server@2.1.11(hono@4.13.23)':
     dependencies:
