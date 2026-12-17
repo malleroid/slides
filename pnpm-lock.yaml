@@ -208,7 +208,7 @@ importers:
     dependencies:
       '@slidev/types':
         specifier: ^53.0.0
-        version: 53.3.0(@nuxt/kit@3.21.11)(@oxc-project/types@0.161.0)(@vue/compiler-sfc@3.5.47)(cac@7.1.1)(crossws@0.4.17(srvx@1.0.9))(rolldown@1.4.0)(srvx@1.0.9)(typescript@6.0.3)(vite@8.4.2(@types/node@22.20.8)(jiti@2.7.0)(yaml@2.9.1))
+        version: 53.3.1(@nuxt/kit@3.21.11)(@oxc-project/types@0.161.0)(@vue/compiler-sfc@3.5.47)(cac@7.1.1)(crossws@0.4.17(srvx@1.0.9))(rolldown@1.4.0)(srvx@1.0.9)(typescript@6.0.3)(vite@8.4.2(@types/node@22.20.8)(jiti@2.7.0)(yaml@2.9.1))
     devDependencies:
       '@slidev/cli':
         specifier: 53.2.1
@@ -227,7 +227,7 @@ importers:
         version: 5.3.2
       '@slidev/types':
         specifier: ^53.0.0
-        version: 53.3.0(@nuxt/kit@3.21.11)(@oxc-project/types@0.161.0)(@vue/compiler-sfc@3.5.47)(cac@7.1.1)(crossws@0.4.17(srvx@1.0.9))(rolldown@1.4.0)(srvx@1.0.9)(typescript@6.0.3)(vite@8.4.2(@types/node@22.20.8)(jiti@2.7.0)(yaml@2.9.1))
+        version: 53.3.1(@nuxt/kit@3.21.11)(@oxc-project/types@0.161.0)(@vue/compiler-sfc@3.5.47)(cac@7.1.1)(crossws@0.4.17(srvx@1.0.9))(rolldown@1.4.0)(srvx@1.0.9)(typescript@6.0.3)(vite@8.4.2(@types/node@22.20.8)(jiti@2.7.0)(yaml@2.9.1))
     devDependencies:
       '@slidev/cli':
         specifier: 53.2.1
@@ -243,7 +243,7 @@ importers:
         version: 5.3.2
       '@slidev/types':
         specifier: ^53.0.0
-        version: 53.3.0(@nuxt/kit@3.21.11)(@oxc-project/types@0.161.0)(@vue/compiler-sfc@3.5.47)(cac@7.1.1)(crossws@0.4.17(srvx@1.0.9))(rolldown@1.4.0)(srvx@1.0.9)(typescript@6.0.3)(vite@8.4.2(@types/node@22.20.8)(jiti@2.7.0)(yaml@2.9.1))
+        version: 53.3.1(@nuxt/kit@3.21.11)(@oxc-project/types@0.161.0)(@vue/compiler-sfc@3.5.47)(cac@7.1.1)(crossws@0.4.17(srvx@1.0.9))(rolldown@1.4.0)(srvx@1.0.9)(typescript@6.0.3)(vite@8.4.2(@types/node@22.20.8)(jiti@2.7.0)(yaml@2.9.1))
     devDependencies:
       '@slidev/cli':
         specifier: 53.2.1
@@ -253,7 +253,7 @@ importers:
     dependencies:
       '@slidev/types':
         specifier: ^53.0.0
-        version: 53.3.0(@nuxt/kit@3.21.11)(@oxc-project/types@0.161.0)(@vue/compiler-sfc@3.5.47)(cac@7.1.1)(crossws@0.4.17(srvx@1.0.9))(rolldown@1.4.0)(srvx@1.0.9)(typescript@6.0.3)(vite@8.4.2(@types/node@22.20.8)(jiti@2.7.0)(yaml@2.9.1))
+        version: 53.3.1(@nuxt/kit@3.21.11)(@oxc-project/types@0.161.0)(@vue/compiler-sfc@3.5.47)(cac@7.1.1)(crossws@0.4.17(srvx@1.0.9))(rolldown@1.4.0)(srvx@1.0.9)(typescript@6.0.3)(vite@8.4.2(@types/node@22.20.8)(jiti@2.7.0)(yaml@2.9.1))
     devDependencies:
       '@slidev/cli':
         specifier: 53.2.1
@@ -269,7 +269,7 @@ importers:
         version: 5.3.1
       '@slidev/types':
         specifier: ^53.0.0
-        version: 53.3.0(@nuxt/kit@3.21.11)(@oxc-project/types@0.161.0)(@vue/compiler-sfc@3.5.47)(cac@7.1.1)(crossws@0.4.17(srvx@1.0.9))(rolldown@1.4.0)(srvx@1.0.9)(typescript@6.0.3)(vite@8.4.2(@types/node@22.20.8)(jiti@2.7.0)(yaml@2.9.1))
+        version: 53.3.1(@nuxt/kit@3.21.11)(@oxc-project/types@0.161.0)(@vue/compiler-sfc@3.5.47)(cac@7.1.1)(crossws@0.4.17(srvx@1.0.9))(rolldown@1.4.0)(srvx@1.0.9)(typescript@6.0.3)(vite@8.4.2(@types/node@22.20.8)(jiti@2.7.0)(yaml@2.9.1))
     devDependencies:
       '@slidev/cli':
         specifier: 53.2.1
@@ -279,7 +279,7 @@ importers:
     dependencies:
       '@slidev/types':
         specifier: ^53.0.0
-        version: 53.3.0(@nuxt/kit@3.21.11)(@oxc-project/types@0.161.0)(@vue/compiler-sfc@3.5.47)(cac@7.1.1)(crossws@0.4.17(srvx@1.0.9))(rolldown@1.4.0)(srvx@1.0.9)(typescript@6.0.3)(vite@8.4.2(@types/node@22.20.8)(jiti@2.7.0)(yaml@2.9.1))
+        version: 53.3.1(@nuxt/kit@3.21.11)(@oxc-project/types@0.161.0)(@vue/compiler-sfc@3.5.47)(cac@7.1.1)(crossws@0.4.17(srvx@1.0.9))(rolldown@1.4.0)(srvx@1.0.9)(typescript@6.0.3)(vite@8.4.2(@types/node@22.20.8)(jiti@2.7.0)(yaml@2.9.1))
     devDependencies:
       '@slidev/cli':
         specifier: 53.2.1
@@ -289,7 +289,7 @@ importers:
     dependencies:
       '@slidev/types':
         specifier: ^53.0.0
-        version: 53.3.0(@nuxt/kit@3.21.11)(@oxc-project/types@0.161.0)(@vue/compiler-sfc@3.5.47)(cac@7.1.1)(crossws@0.4.17(srvx@1.0.9))(rolldown@1.4.0)(srvx@1.0.9)(typescript@6.0.3)(vite@8.4.2(@types/node@22.20.8)(jiti@2.7.0)(yaml@2.9.1))
+        version: 53.3.1(@nuxt/kit@3.21.11)(@oxc-project/types@0.161.0)(@vue/compiler-sfc@3.5.47)(cac@7.1.1)(crossws@0.4.17(srvx@1.0.9))(rolldown@1.4.0)(srvx@1.0.9)(typescript@6.0.3)(vite@8.4.2(@types/node@22.20.8)(jiti@2.7.0)(yaml@2.9.1))
     devDependencies:
       '@slidev/cli':
         specifier: 53.2.1
@@ -299,7 +299,7 @@ importers:
     dependencies:
       '@slidev/types':
         specifier: ^53.0.0
-        version: 53.3.0(@nuxt/kit@3.21.11)(@oxc-project/types@0.161.0)(@vue/compiler-sfc@3.5.47)(cac@7.1.1)(crossws@0.4.17(srvx@1.0.9))(rolldown@1.4.0)(srvx@1.0.9)(typescript@6.0.3)(vite@8.4.2(@types/node@22.20.8)(jiti@2.7.0)(yaml@2.9.1))
+        version: 53.3.1(@nuxt/kit@3.21.11)(@oxc-project/types@0.161.0)(@vue/compiler-sfc@3.5.47)(cac@7.1.1)(crossws@0.4.17(srvx@1.0.9))(rolldown@1.4.0)(srvx@1.0.9)(typescript@6.0.3)(vite@8.4.2(@types/node@22.20.8)(jiti@2.7.0)(yaml@2.9.1))
     devDependencies:
       '@slidev/cli':
         specifier: 53.2.1
@@ -312,7 +312,7 @@ importers:
         version: 1.2.5
       '@slidev/types':
         specifier: ^53.0.0
-        version: 53.3.0(@nuxt/kit@3.21.11)(@oxc-project/types@0.161.0)(@vue/compiler-sfc@3.5.47)(cac@7.1.1)(crossws@0.4.17(srvx@1.0.9))(rolldown@1.4.0)(srvx@1.0.9)(typescript@6.0.3)(vite@8.4.2(@types/node@22.20.8)(jiti@2.7.0)(yaml@2.9.1))
+        version: 53.3.1(@nuxt/kit@3.21.11)(@oxc-project/types@0.161.0)(@vue/compiler-sfc@3.5.47)(cac@7.1.1)(crossws@0.4.17(srvx@1.0.9))(rolldown@1.4.0)(srvx@1.0.9)(typescript@6.0.3)(vite@8.4.2(@types/node@22.20.8)(jiti@2.7.0)(yaml@2.9.1))
     devDependencies:
       '@slidev/cli':
         specifier: 53.2.1
@@ -322,7 +322,7 @@ importers:
     dependencies:
       '@slidev/types':
         specifier: ^53.0.0
-        version: 53.3.0(@nuxt/kit@3.21.11)(@oxc-project/types@0.161.0)(@vue/compiler-sfc@3.5.47)(cac@7.1.1)(crossws@0.4.17(srvx@1.0.9))(rolldown@1.4.0)(srvx@1.0.9)(typescript@6.0.3)(vite@8.4.2(@types/node@22.20.8)(jiti@2.7.0)(yaml@2.9.1))
+        version: 53.3.1(@nuxt/kit@3.21.11)(@oxc-project/types@0.161.0)(@vue/compiler-sfc@3.5.47)(cac@7.1.1)(crossws@0.4.17(srvx@1.0.9))(rolldown@1.4.0)(srvx@1.0.9)(typescript@6.0.3)(vite@8.4.2(@types/node@22.20.8)(jiti@2.7.0)(yaml@2.9.1))
     devDependencies:
       '@slidev/cli':
         specifier: 53.2.1
@@ -1076,8 +1076,8 @@ packages:
     resolution: {integrity: sha512-UMijZ95zzjokDXGHqhkY0sfVApddXSl9zOEk+2GECjvwOKd//dC8b7HNV8IVyE+mT0CV6i4xVRCAIaliSIpJGQ==}
     engines: {node: '>=22.12.0'}
 
-  '@slidev/types@53.3.0':
-    resolution: {integrity: sha512-GIRW9KgZHhL8Jyh6c5Xp/Wd0GBnj/Gm8lsJKn9CU64ZLAiAEGN6LGUFRqB6ucHxK7ThBs0ArqqM9sUeqxpm7/Q==}
+  '@slidev/types@53.3.1':
+    resolution: {integrity: sha512-TrCEY5xULIfFR9BrJGs0DT6CmxrFqF2TGnvjKsuUIPCXX6nWe3SnKL98oXZlSbBvJJlrXlrmvKKMJTUxSd7mSQ==}
     engines: {node: '>=22.12.0'}
 
   '@types/d3-array@3.2.2':
@@ -4345,7 +4345,7 @@ snapshots:
       - vite
       - webpack
 
-  '@slidev/types@53.3.0(@nuxt/kit@3.21.11)(@oxc-project/types@0.161.0)(@vue/compiler-sfc@3.5.47)(cac@7.1.1)(crossws@0.4.17(srvx@1.0.9))(rolldown@1.4.0)(srvx@1.0.9)(typescript@6.0.3)(vite@8.4.2(@types/node@22.20.8)(jiti@2.7.0)(yaml@2.9.1))':
+  '@slidev/types@53.3.1(@nuxt/kit@3.21.11)(@oxc-project/types@0.161.0)(@vue/compiler-sfc@3.5.47)(cac@7.1.1)(crossws@0.4.17(srvx@1.0.9))(rolldown@1.4.0)(srvx@1.0.9)(typescript@6.0.3)(vite@8.4.2(@types/node@22.20.8)(jiti@2.7.0)(yaml@2.9.1))':
     dependencies:
       '@antfu/utils': 9.3.0
       '@shikijs/markdown-it': 4.6.1
