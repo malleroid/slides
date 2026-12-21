@@ -8,6 +8,6 @@
   },
   "devDependencies": {
     "@slidev/addon-comark": "53.5.0",
-    "@slidev/cli": "53.5.0"
+    "@slidev/cli": "53.5.1"
   }
 }
