@@ -12,5 +12,11 @@
   "vulnerabilityAlerts": {
     "enabled": true,
     "labels": ["dependencies", "security"]
-  }
+  },
+  "packageRules": [
+    {
+      "matchPackageNames": ["@slidev/**"],
+      "groupName": "slidev"
+    }
+  ]
 }
