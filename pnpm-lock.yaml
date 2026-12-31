@@ -224,10 +224,10 @@ importers:
     dependencies:
       '@fontsource-variable/inter':
         specifier: ^6.0.0
-        version: 6.0.0
+        version: 6.0.1
       '@fontsource/libre-baskerville':
         specifier: ^6.0.0
-        version: 6.0.0
+        version: 6.0.1
       '@fontsource/noto-sans-jp':
         specifier: ^6.0.0
         version: 6.0.0
@@ -243,7 +243,7 @@ importers:
     dependencies:
       '@fontsource-variable/inter':
         specifier: ^6.0.0
-        version: 6.0.0
+        version: 6.0.1
       '@fontsource-variable/noto-sans-jp':
         specifier: ^6.0.0
         version: 6.0.0
@@ -616,8 +616,8 @@ packages:
   '@floating-ui/utils@0.2.12':
     resolution: {integrity: sha512-HpCo8tmWzLVad5s2d19EhAz5zqrrQ6s69qd6moPMQvkOuSwDT1YgRfWSVuc4ennqrgv3OHppiOGMQ7oC13yIww==}
 
-  '@fontsource-variable/inter@6.0.0':
-    resolution: {integrity: sha512-sMmOXLk3u91uicB3uoUosbHxmCsVDkUmoLLWerjtW84E7GM7+l7UWnL88QpLGBu+Q+LSVGRUAke1POLzaTCFng==}
+  '@fontsource-variable/inter@6.0.1':
+    resolution: {integrity: sha512-VFakf7imBMTVCdtuReS2pq/Bg7oD+aN6iEl50LgA9Xtw8+IiI94JDRfTNhzbtSrOB5a30GddSB0xLOxqvaa8Hw==}
 
   '@fontsource-variable/noto-sans-jp@6.0.0':
     resolution: {integrity: sha512-REF7DsBPeqQQQTVAngz/1Bg16+aPirMq9KcZogW1hdYk3tRHJXpSPl3h+xOQmtN7LDmV9hRVfZA1yUQBfwbiuw==}
@@ -625,8 +625,8 @@ packages:
   '@fontsource/ibm-plex-sans-jp@6.0.0':
     resolution: {integrity: sha512-7ZgVpOEYgAj9oPHLo8IkNlMN5FJKSAoPwc0d7nMrEX7FqzmnaqPmIjLQl+DSCpj49Qec5CYnZBpPG1Ns7z8YXA==}
 
-  '@fontsource/libre-baskerville@6.0.0':
-    resolution: {integrity: sha512-2+OGb+IR5BYrme+mZxzssx+y+X3sJa0WUyB6p/7J6MQG0sg7GvV4IuW8VPoBOpAAteyat24bFGlMydE/XC/4nA==}
+  '@fontsource/libre-baskerville@6.0.1':
+    resolution: {integrity: sha512-2iahyASAaB5DDoq6nP97f0UA+stlfNMK9PTUkr6vh8TI+MslxGUWfFZYSS6uQoy0aijkQ25L1K3anFNmMHttCA==}
 
   '@fontsource/monaspace-neon@6.0.0':
     resolution: {integrity: sha512-Io81bDA+zy/OotOiNAblnDsWi8YrRFN0QNk7sfrgxQdlpJlI81/Dq3EmsQm468SRGaVSZELOPUEnOAA+8FIj+g==}
@@ -3725,13 +3725,13 @@ snapshots:
 
   '@floating-ui/utils@0.2.12': {}
 
-  '@fontsource-variable/inter@6.0.0': {}
+  '@fontsource-variable/inter@6.0.1': {}
 
   '@fontsource-variable/noto-sans-jp@6.0.0': {}
 
   '@fontsource/ibm-plex-sans-jp@6.0.0': {}
 
-  '@fontsource/libre-baskerville@6.0.0': {}
+  '@fontsource/libre-baskerville@6.0.1': {}
 
   '@fontsource/monaspace-neon@6.0.0': {}
 
