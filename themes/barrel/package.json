@@ -28,10 +28,10 @@
     "@fontsource/libre-baskerville": "^6.0.0",
     "@fontsource-variable/inter": "^6.0.0",
     "@fontsource/noto-sans-jp": "^6.0.0",
-    "@slidev/types": "^53.0.0"
+    "@slidev/types": "^54.0.0"
   },
   "devDependencies": {
-    "@slidev/cli": "53.7.0"
+    "@slidev/cli": "54.0.0"
   },
   "slidev": {
     "colorSchema": "dark",
