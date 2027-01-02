@@ -28,7 +28,9 @@
     "@slidev/types": "^54.0.0"
   },
   "devDependencies": {
-    "@slidev/cli": "54.0.0"
+    "@slidev/addon-katex": "54.0.0",
+    "@slidev/cli": "54.0.0",
+    "@slidev/export": "54.0.0"
   },
   "slidev": {
     "colorSchema": "both",
